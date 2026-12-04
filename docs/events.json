@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:28:42.447895Z",
+  "generated_at": "2026-12-04T14:03:33.120169Z",
   "events": [
     {
       "title": "Championship 26-27 S2 Last Chance Qualifier",
@@ -97,6 +97,15 @@
       "section": "Shop Events",
       "label": "Tournament",
       "period_text": "February 1 \u2013 April 30, 2027",
+      "start_date": null,
+      "end_date": null
+    },
+    {
+      "title": "Store Tournament 2027 Vol. 1",
+      "url": "https://en.onepiece-cardgame.com/events/02_597.html",
+      "section": "Shop Events",
+      "label": "Tournament",
+      "period_text": "January 1 \u2013 March 31, 2027",
       "start_date": null,
       "end_date": null
     },
