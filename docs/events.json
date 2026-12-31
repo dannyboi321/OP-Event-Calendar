@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:56:52.971915Z",
+  "generated_at": "2026-12-31T10:30:35.286966Z",
   "events": [
     {
       "title": "Championship 26-27 S2 Last Chance Qualifier",
@@ -29,57 +29,12 @@
       "end_date": "2027-01-31"
     },
     {
-      "title": "Championship 26-27 Regionals Season 2",
-      "url": "https://en.onepiece-cardgame.com/events/regional-season2-26-27.html",
-      "section": "Championship",
-      "label": "Tournament",
-      "period_text": "August 2026 onwards",
-      "start_date": "2026-08-01",
-      "end_date": null
-    },
-    {
-      "title": "Championship 26-27 Regionals Season 2 Side Event Prize Wall",
-      "url": "https://en.onepiece-cardgame.com/events/regional-season2-side.html",
-      "section": "Championship",
-      "label": "Tournament",
-      "period_text": "August 2026 onwards",
-      "start_date": "2026-08-01",
-      "end_date": null
-    },
-    {
-      "title": "CS26-27 Store Championship October (Season 2)",
-      "url": "https://en.onepiece-cardgame.com/events/storecs_october.html",
-      "section": "Championship",
-      "label": "Tournament",
-      "period_text": "August 2026 onwards",
-      "start_date": "2026-08-01",
-      "end_date": null
-    },
-    {
-      "title": "Treasure Cup December 2026",
-      "url": "https://en.onepiece-cardgame.com/events/treasure-cup-dec-2026.html",
-      "section": "Official Events",
-      "label": "Tournament",
-      "period_text": "December 2026 onwards",
-      "start_date": "2026-12-01",
-      "end_date": null
-    },
-    {
       "title": "BANDAI CARD GAMES Fest 26-27",
       "url": "https://en.onepiece-cardgame.com/events/bcgfest26-27.html",
       "section": "Official Events",
       "label": "Tournament",
       "period_text": "October 2026 \u2013 Enjoy Bandai\u2019s trading card game titles and connecting with fellow fans at \u201cBANDAI CARD GAMES Fest\u201d, a card game event featuring BANDAI CARD GAMES\u2019 titles!",
       "start_date": null,
-      "end_date": null
-    },
-    {
-      "title": "Treasure Cup August 2026",
-      "url": "https://en.onepiece-cardgame.com/events/treasure-cup-august-2026.html",
-      "section": "Official Events",
-      "label": "Tournament",
-      "period_text": "August 2026 onwards",
-      "start_date": "2026-08-01",
       "end_date": null
     },
     {
@@ -106,15 +61,6 @@
       "section": "Shop Events",
       "label": "Tournament",
       "period_text": "January 1 \u2013 March 31, 2027",
-      "start_date": null,
-      "end_date": null
-    },
-    {
-      "title": "Store Tournament 2026 Vol. 4",
-      "url": "https://en.onepiece-cardgame.com/events/02_452.html",
-      "section": "Shop Events",
-      "label": "Tournament",
-      "period_text": "October 1 \u2013 December 31, 2026",
       "start_date": null,
       "end_date": null
     }
